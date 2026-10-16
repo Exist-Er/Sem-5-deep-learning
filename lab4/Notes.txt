@@ -1,0 +1,13 @@
+Forward propagation
+A[3] = σ(σ(σ(XW[1]+b[1])W[2]+b[2])W[3]+b[3])
+
+Output layer error
+δ5 = y5(1−y5)(ytarget−y5)
+
+Hidden Layer error
+δ3 = y3(1−y3)(w1,3×δ5)
+
+Weight Updates
+Δw2,3 = learning rate * error term * input from previous neuron
+
+Just add the weight updates to the old weight(repeat till convergence)
