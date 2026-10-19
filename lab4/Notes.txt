@@ -11,3 +11,9 @@ Weight Updates
 Δw2,3 = learning rate * error term * input from previous neuron
 
 Just add the weight updates to the old weight(repeat till convergence)
+
+# after implementing the code
+the error is very high ~2.
+I think this is because the dimensionality is very high for the current structure.
+If the dimensionality gets reduced or the number of neurons are increased per layer, the results may improve
+
